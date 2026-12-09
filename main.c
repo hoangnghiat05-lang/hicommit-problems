@@ -2,7 +2,7 @@
 
 int main() {
   float w,h,BMI;
-  scanf("%if %if",&h,&w);
+  scanf("%f %f",&h,&w);
   BMI = w / ( h * h / 10000 );
    if (BMI < 18.5) {
     printf("UNDERWEIGHT");
