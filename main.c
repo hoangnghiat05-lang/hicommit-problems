@@ -15,7 +15,7 @@ int main() {
     }else if (Kwh <=400){
        tongtien = Kwh * 1678 +(Kwh-50) * 1734 + (Kwh-100) * 2014 + (Kwh-200) * 2536 + (Kwh-300) * 2834;
     }else{
-       tongtien = Kwh * 1678 +(Kwh-50) * 1734 + (Kwh-100) * 2014 + (Kwh-200) * 2536 + (Kwh-300) * 2834 + (Kwh-400) * =2927;
+       tongtien = Kwh * 1678 +(Kwh-50) * 1734 + (Kwh-100) * 2014 + (Kwh-200) * 2536 + (Kwh-300) * 2834 + (Kwh-400) * 2927;
     }
   printf(" %f",tongtien);
   return 0;
