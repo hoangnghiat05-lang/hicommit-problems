@@ -3,7 +3,7 @@
 int main() {
   float d,tien = 0;
   scanf ("%d",&tien);
-  tien = 0
+  tien = 0;
   if( d <= 1 ){
     tien = 1 * 15000
   }else if( 1 < d && d <= 5 ){
