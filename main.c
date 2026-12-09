@@ -2,7 +2,7 @@
 
 int main() {
   int Kwh,tongtien;
-  scanf("%f,&Kwh");
+  scanf("%d",&Kwh);
 
     if (Kwh <=50){
       tongtien = Kwh * 1678;
@@ -17,6 +17,6 @@ int main() {
     }else{
        tongtien = Kwh * 1678 +(Kwh-50) * 1734 + (Kwh-100) * 2014 + (Kwh-200) * 2536 + (Kwh-300) * 2834 + (Kwh-400) * 2927;
     }
-  printf(" %f",tongtien);
+  printf(" %d",tongtien);
   return 0;
 }
