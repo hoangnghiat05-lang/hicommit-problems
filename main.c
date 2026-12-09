@@ -1,16 +1,15 @@
 #include <stdio.h>
 
 int main() {
-  float d,tien = 0;
-  scanf ("%d",&tien);
-  tien = 0;
+  double d,tien = 0;
+  scanf ("%if",&d);
   if( d <= 1 ){
-    tien = 1 * 15000
+    tien = 1 * 15000;
   }else if( 1 < d && d <= 5 ){
-    tien = 1 * 15000 + ( d - 1 ) * 13000
+    tien = 1 * 15000 + ( d - 1 ) * 13000;
   }else ( d > 5 ){
-    tien = 1 * 15000 + 4 * 13000 + (d-5) * 11000
+    tien = 1 * 15000 + 4 * 13000 + (d-5) * 11000;
   }
-  printf ("%d",&tien);
+  printf ("%d",(int)tien);
   return 0;
 }
