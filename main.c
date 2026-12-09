@@ -1,11 +1,29 @@
-// HICOMMIT TEMPLATE FOR C
 #include <stdio.h>
 
 int main() {
-    
-    /*
-        Your code goes here. Happy coding!
-    */
+  float Kwh;dongia1,dongia2,dongia3,dongia4,dongia5,dongia6,tongtien;
+  scanf("%f,&Kwh");
 
-    return 0;
+  dongia1 =1678;
+  dongia2 =1734;
+  dongia3 =2014;
+  dongia4 =2536;
+  dongia5 =2834;
+  dongia6 =2927;
+
+    if (Kwh <=50){
+      tongtien = Kwh * dongia1;
+    }else if (Kwh <=100){
+       tongtien = Kwh * dongia1 +(Kwh-50) * dongia2;
+    }else if (Kwh <=200){
+       tongtien = Kwh * dongia1 +(Kwh-50) * dongia2 + (Kwh-100) * dongia3;
+    }else if (Kwh <=300){
+       tongtien = Kwh * dongia1 +(Kwh-50) * dongia2 + (Kwh-100) * dongia3 + (Kwh-200) * dongia4;
+    }else if (Kwh <=400){
+       tongtien = Kwh * dongia1 +(Kwh-50) * dongia2 + (Kwh-100) * dongia3 + (Kwh-200) * dongia4 + (Kwh-300) * donhia5;
+    }else{
+       tongtien = Kwh * dongia1 +(Kwh-50) * dongia2 + (Kwh-100) * dongia3 + (Kwh-200) * dongia4 + (Kwh-300) * donhia5 + (Kwh-400) * dongia6;
+    }
+  printf("tong tien la: %fdong",tongtien)
+  return 0;
 }
