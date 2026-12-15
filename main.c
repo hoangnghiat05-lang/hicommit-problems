@@ -1,4 +1,5 @@
 #include <stdio.h>
+  int main() {
   int m , d ,y ;
   1 <= m <= 12 ;
   scanf (" %d %d %d", &m ,&d ,&y);
@@ -12,6 +13,6 @@
     printf("INVALID");
   }
    
-int main() {
+
   return 0;
 }
