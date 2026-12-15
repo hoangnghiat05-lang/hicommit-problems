@@ -14,10 +14,10 @@
             if (d<=30){
             printf("VALID");
           } 
-    } else {
+     else {
         printf("INVALID");
       } 
-    else if (m==2){
+    }else if (m==2){
           if ((y%400==0)||y%4==0&&y%100!=0){
             if (d<=29){
               printf("VALID");
