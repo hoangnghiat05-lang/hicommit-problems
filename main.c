@@ -18,7 +18,7 @@ int main() {
     } else if (dtb >= 4.0 && dtb < 5.0) {
         printf("D");
     } else {
-        print("F");
+        printf("F");
     }
     return 0;
 }
