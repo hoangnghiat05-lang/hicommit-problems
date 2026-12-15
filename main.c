@@ -1,11 +1,22 @@
-// HICOMMIT TEMPLATE FOR C
 #include <stdio.h>
 
 int main() {
-    
-    /*
-        Your code goes here. Happy coding!
-    */
-
-    return 0;
+  float gpa , min ;
+  int abs;
+  scanf ("%f %f %d"&gpa,&min,&abs);
+  if (abs > 3){
+    printf("FAIL_ATTENDANCE");
+  }else if ("min < 4.0"){
+    printf("FAIL_SUBJECT");
+  }else if ("gpa >= 8.0 && min >= 7.0"){
+    print("EXCELLENT");
+  }else if ("pa >= 6.5 && min >= 5.0"){
+    print("GOOD");
+  }else if ("gpa >= 5.0 && min >= 4.0"){
+    print("PASS");
+  }else{
+    print("FAIL");
+  }
+  
+  return 0;
 }
