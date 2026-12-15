@@ -1,9 +1,9 @@
-#include <stdio.h>
+,#include <stdio.h>
 
 int main() {
   float gpa , min ;
   int abs;
-  scanf ("%f %f %d"&gpa,&min,&abs);
+  scanf ("%f %f %d",&gpa,&min,&abs);
   if (abs > 3){
     printf("FAIL_ATTENDANCE");
   }else if ("min < 4.0"){
@@ -15,7 +15,7 @@ int main() {
   }else if ("gpa >= 5.0 && min >= 4.0"){
     print("PASS");
   }else{
-    print("FAIL");
+    printf("FAIL");
   }
   
   return 0;
