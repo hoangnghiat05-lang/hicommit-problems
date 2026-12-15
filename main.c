@@ -9,7 +9,7 @@ int main() {
   }else if ("min < 4.0"){
     printf("FAIL_SUBJECT");
   }else if ("gpa >= 8.0 && min >= 7.0"){
-    print("EXCELLENT");
+    printf("EXCELLENT");
   }else if ("pa >= 6.5 && min >= 5.0"){
     print("GOOD");
   }else if ("gpa >= 5.0 && min >= 4.0"){
