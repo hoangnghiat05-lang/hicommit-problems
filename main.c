@@ -11,9 +11,9 @@ int main() {
   }else if ("gpa >= 8.0 && min >= 7.0"){
     printf("EXCELLENT");
   }else if ("pa >= 6.5 && min >= 5.0"){
-    print("GOOD");
+    printf("GOOD");
   }else if ("gpa >= 5.0 && min >= 4.0"){
-    print("PASS");
+    printf("PASS");
   }else{
     printf("FAIL");
   }
