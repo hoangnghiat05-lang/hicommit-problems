@@ -12,7 +12,7 @@ int main() {
         } else if (x < 0) {
             a++;
         } else {
-            k+;
+            k++;
         }
     }
     printf("%d %d %d\n", d, a, k);
