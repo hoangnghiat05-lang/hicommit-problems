@@ -1,18 +1,20 @@
 #include <stdio.h>
-#include <stdlib.h>
-
 int main() {
-    int n, i, a=0,b=0,c=0;
-    scanf("%d",&n);
-    int *arr = (int*) malloc(n*sizeof(int));
-    for (i = 0; i < n; i++){
-        scanf("%d",&arr[i])
+    int n, x;
+    int d = 0, a = 0, k = 0
+    if (scanf("%d", &n) != 1) {
+        return 0;
     }
-    for (i = 0; i < n; i++){
-        if (arr[i]>0) a++;
-        else if (arr[i]<0) b++;
-        else c++;
+    for (int i = 0; i < n; i++) {
+        scanf("%d", &x);
+        if (x > 0) {
+            d++;
+        } else if (x < 0) {
+            a++;
+        } else {
+            k+;
+        }
     }
-    printf("%d %d %d",a,b,c);
+    printf("%d %d %d\n", d, a, k);
     return 0;
 }
