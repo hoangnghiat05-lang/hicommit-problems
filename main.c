@@ -6,12 +6,12 @@ int main() {
     scanf("%d", &n );
 
     if (n <= 0) {
-        printf("%d", n );
+        printf("%d", i ,n );
     } else {
         for (i = 1; i <= n; i++) {
             tong += i;
         }
-        printf("%d", tong );
+        printf("%d", n , tong );
     }
 
     return 0;
