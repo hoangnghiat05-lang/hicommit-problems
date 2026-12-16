@@ -13,7 +13,7 @@ int main() {
             return 0;
         }
     }
-    print("YES");
+    printf("YES");
 
     return 0;
 }
