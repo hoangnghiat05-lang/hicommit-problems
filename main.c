@@ -7,7 +7,7 @@ int main() {
     if(scanf("%d" , &n) == 1){
       
     } for (i = 1; i <= n; i++) 
-      p = p + 1
+      p = p + 1;
 }
         print("%%lld" , p);
     
