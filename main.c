@@ -7,7 +7,9 @@ int main() {
 
     scanf("%d", &n);
 
-    if (n < 0) 
+    if (n < 0) {
+      
+    }
      else {
         for (i = 1; i <= n; i++) { 
             giaiThua *= i;
