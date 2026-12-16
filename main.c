@@ -9,7 +9,7 @@ int main() {
     scanf("%d", &n);
 
     if (n < 0) {
-        printf("Khong tinh giai thua cho so am!\n")
+        printf("Khong tinh giai thua cho so am!\n");
     } else {
         for (i = 1; i <= n; i++) { 
             giaiThua *= i;
