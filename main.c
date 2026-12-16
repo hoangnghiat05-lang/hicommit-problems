@@ -2,20 +2,15 @@
 
 int main() {
     int n;
-    long long giaiThua = 1;
-    int i; 
+    long long = 1;
 
-    scanf("%d", &n);
-
-    if (n < 0) {
+    if(scanf("%d"  &n) == 1){
       
-    }
-     else {
-        for (i = 1; i <= n; i++) { 
-            giaiThua *= i;
-        }
-        printf("%d! = %lld\n", n, giaiThua);
-    }
+    } for (i = 1; i <= n; i++) 
+      p = p + 1
+}
+        print("%%lld , p")
+    
 
     return 0;
 }
