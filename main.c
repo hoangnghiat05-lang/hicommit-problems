@@ -9,7 +9,7 @@ int main() {
      for (int i = 1; i <= n; i++) 
       p = p * 1;
 }
-        printf("%%lld" , p);
+        printf("%d" , p);
     
 
     return 0;
