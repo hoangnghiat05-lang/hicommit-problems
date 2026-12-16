@@ -6,7 +6,7 @@ int main() {
     scanf("%d", &n );
 
     if (n <= 0) {
-        printf("%d", i ,n );
+        printf("%d", n );
     } else {
         for (i = 1; i <= n; i++) {
             tong += i;
