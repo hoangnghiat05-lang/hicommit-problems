@@ -6,7 +6,7 @@ int main() {
 
     if(scanf("%d" , &n) == 1){
       
-     for (i = 1; i <= n; i++) 
+     for (int i = 1; i <= n; i++) 
       p = p * 1;
 }
         printf("%%lld" , p);
