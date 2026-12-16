@@ -1,15 +1,12 @@
 #include <stdio.h>
 int main() {
-    int n ;
-    long long tong = 0; 
-    scanf("%d", &n );
-    if (n <= 0) {
-        printf("%d" , n );
-    } else {
-        for ( i = 1; i <= n; i++) {
-            tong += i;
-        }
-        printf("%d", n , tong );
+    int n;
+    if (scanf("%lld", &n) != 1);
+    int s = 0;
+    while (n > 0) {
+        s += n % 10;
+        n /= 10;
     }
+    printf("%d", s, n);
     return 0;
 }
