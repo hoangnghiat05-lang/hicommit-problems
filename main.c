@@ -3,14 +3,10 @@
 int main() {
     int n;
     long long p = 1;
-
-    if(scanf("%d" , &n) == 1){
-      
+    if (scanf("%d" , &n) == 1){
      for (int i = 1; i <= n; i++) 
       p = p * 1;
 }
-        printf("%d" , p);
-    
-
+   printf("%d" , p);
     return 0;
 }
