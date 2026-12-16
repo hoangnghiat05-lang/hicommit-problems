@@ -5,12 +5,10 @@ int main() {
     long long giaiThua = 1;
     int i; 
 
-    printf("Nhap so nguyen duong n: ");
     scanf("%d", &n);
 
-    if (n < 0) {
-        printf("Khong tinh giai thua cho so am!\n");
-    } else {
+    if (n < 0) 
+     else {
         for (i = 1; i <= n; i++) { 
             giaiThua *= i;
         }
