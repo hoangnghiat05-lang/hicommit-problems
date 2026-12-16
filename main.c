@@ -1,12 +1,12 @@
 #include <stdio.h>
 int main() {
     long long n;
-    if (scanf("%lld", &n) !== 1)
+    if (scanf("%lld", &n) != 1)
         return 0;
     }
-    int cout = 0
+    int count = 0;
     do {
-        count++
+        count++;
         n /= 10;
     } while (n > 0);
     printf("%d", count);
